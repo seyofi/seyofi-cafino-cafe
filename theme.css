@@ -1,0 +1,67 @@
+/* Cafino: warm terracotta + cream + olive, organic rounded, dotted menu leaders. */
+:root {
+  --bg: #FBF3E7; --ink: #3A2A1E; --muted: #8A7560; --brand: #A8462F; --on-brand: #fff;
+  --accent: #6B7A4F; --on-accent: #fff; --soft: #F3E4CC; --line: rgba(58, 42, 30, .16);
+  --head: 'Aref Ruqaa', 'Fraunces', Georgia, serif; --night: #2B1F16; --radius: 28px;
+}
+.wordmark { font-family: 'Fraunces', serif; font-style: italic; font-weight: 600; }
+h1, h2 { font-weight: 700; }
+.btn { border-radius: 999px; }
+
+.top { background: var(--bg); border-bottom: none; }
+.top .logo { color: var(--brand); }
+.top .logo small { color: var(--ink); opacity: .65; }
+.top .btn.small { background: var(--brand); border-color: var(--brand); }
+
+/* hero: organic, warm, rounded-bottom band */
+.hero { background: var(--soft); padding-block: clamp(44px, 7vw, 80px) 0; text-align: center; position: relative; overflow: hidden; border-radius: 0 0 50% 50% / 0 0 60px 60px; }
+.hero .wrap { max-width: 740px; position: relative; z-index: 1; }
+.eyebrow { display: block; font-family: var(--head); color: var(--accent); font-size: 1.15rem; margin-bottom: 10px; }
+.hero h1 { font-size: clamp(2.3rem, 5.2vw, 3.6rem); color: var(--ink); line-height: 1.2; }
+.hero p { margin: 18px auto 0; max-width: 54ch; color: var(--muted); font-size: 1.1rem; }
+.hero .cta { display: flex; justify-content: center; gap: 14px; margin-top: 26px; flex-wrap: wrap; }
+.hero .btn.outline { background: transparent; border: 1px solid var(--ink); color: var(--ink); }
+.hero .scene { width: min(70%, 280px); aspect-ratio: 1/1; margin: 36px auto 0; position: relative; z-index: 1; }
+
+/* trust strip: warm pills instead of boxes */
+.trust-bar { background: var(--bg); }
+.trust-grid { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; padding-block: 30px; }
+.trust-item { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 10px 22px; display: flex; align-items: center; gap: 8px; }
+.trust-item strong { font-family: var(--head); color: var(--brand); font-size: 1.15rem; direction: ltr; unicode-bidi: isolate; }
+.trust-item span { color: var(--muted); font-size: .88rem; }
+
+/* menu: classic dotted-leader price list, organic section */
+.menu-cat { margin-top: 36px; }
+.menu-cat h3 { font-family: var(--head); color: var(--accent); font-size: 1.3rem; margin-bottom: 14px; }
+.menu-list { list-style: none; display: grid; gap: 14px; }
+.menu-row { display: flex; align-items: baseline; gap: 8px; }
+.menu-row .name { font-weight: 700; white-space: nowrap; }
+.menu-row .desc { color: var(--muted); font-size: .88rem; white-space: nowrap; }
+.menu-row .dots { flex: 1; border-bottom: 2px dotted var(--line); transform: translateY(-4px); min-width: 20px; }
+.menu-row .price { font-family: var(--head); color: var(--brand); white-space: nowrap; font-size: 1.05rem; }
+
+/* why: organic blob-cards */
+.why-cards { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 36px; }
+@media (max-width: 820px) { .why-cards { grid-template-columns: 1fr; } }
+.why-cards li { background: #fff; border-radius: 28px 28px 28px 6px; padding: 26px 24px; border: 1px solid var(--line); }
+.why-cards h3 { font-family: var(--head); font-size: 1.15rem; color: var(--ink); margin-bottom: 8px; }
+.why-cards p { color: var(--muted); font-size: .92rem; }
+
+/* build CTA */
+.build { background: var(--night); color: #fff; padding: clamp(32px, 6vw, 56px); border-radius: 36px; text-align: center; }
+.build h2 { font-family: var(--head); }
+.build .price-tag { font-family: var(--head); color: var(--accent); font-size: 1.3rem; margin: 14px 0 22px; }
+.build .cta { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+.build .btn { background: var(--brand); border-color: var(--brand); }
+.build .btn.ghost { background: transparent; border: 1px solid rgba(255, 255, 255, .5); color: #fff; }
+
+/* faq */
+.faq-list { margin-top: 26px; display: grid; gap: 10px; }
+.faq-list details { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 16px 22px; }
+.faq-list summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: '+'; color: var(--brand); flex: none; font-size: 1.2rem; }
+.faq-list details[open] summary::after { content: '–'; }
+.faq-list p { margin-top: 10px; color: var(--muted); }
+
+.ai-note { color: var(--muted); font-size: .86rem; margin-top: 16px; }
